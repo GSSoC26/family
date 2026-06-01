@@ -33,7 +33,7 @@ This repo is the central space for everything contributor-related - guidelines, 
 > [Browse Projects](https://gssoc.girlscript.org/projects) - Find projects to contribute to  
 > [Getting Started with Git](./guidelines/getting-started-with-git.md) - Never used Git before? Start here  
 > [Contribution Guidelines](./guidelines/CONTRIBUTING.md) - Must read before raising your first PR  
-> [YouTube](https://www.youtube.com/@girlscriptfoundation45) - Past livestreams, tutorials, and program updates  
+> [YouTube](https://www.youtube.com/@girlscript-foundation) - Past livestreams, tutorials, and program updates  
 
 ---
 
@@ -177,6 +177,6 @@ Post it on the [discussions page](https://github.com/orgs/GSSoC26/discussions/ne
 
 ### GirlScript Summer of Code 2026
 
-[Website](https://gssoc.girlscript.tech/) | [Instagram](https://www.instagram.com/girlscriptsummerofcode/?hl=en) | [LinkedIn](https://www.linkedin.com/company/girlscriptsoc) | [Twitter](https://twitter.com/girlscriptsoc) | [YouTube](https://www.youtube.com/@girlscriptfoundation45)
+[Website](https://gssoc.girlscript.tech/) | [Instagram](https://www.instagram.com/girlscriptsummerofcode/?hl=en) | [LinkedIn](https://www.linkedin.com/company/girlscriptsoc) | [Twitter](https://twitter.com/girlscriptsoc) | [YouTube](https://www.youtube.com/@girlscript-foundation)
 
 </div>
