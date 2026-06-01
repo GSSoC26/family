@@ -1,6 +1,8 @@
-<h1 align="center">GSSoC'26 - Contributor Space</h1>
-
 <div align="center">
+
+<img src="https://raw.githubusercontent.com/girlscript/gssoc-assets/main/Logos/GS_logo_White.png#gh-dark-mode-only" alt="GSSoC Logo" width="500"/><br><br>
+
+<h1>GSSoC'26 - Contributor Space</h1>
 
 <a href="https://github.com/GSSoC26/family/stargazers"><img src="https://img.shields.io/github/stars/GSSoC26/family" alt="Stars Badge"/></a>
 <a href="https://github.com/GSSoC26/family/network/members"><img src="https://img.shields.io/github/forks/GSSoC26/family" alt="Forks Badge"/></a>
